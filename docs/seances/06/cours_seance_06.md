@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Modules, fonction `main()`
 
+[Syllabus](syllabus_seance_06.html)
 [Quiz](quiz_seance_06.html)
 [Exercices](exercices_seance_06.html)
 

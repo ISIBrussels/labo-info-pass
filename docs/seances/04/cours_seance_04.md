@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Fonctions *built-in* et méthodes d'instances
 
+[Syllabus](syllabus_seance_04.html)
 [Quiz](quiz_seance_04.html)
 [Exercices](exercices_seance_04.html)
 

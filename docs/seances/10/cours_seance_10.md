@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 pandas
 
+[Syllabus](syllabus_seance_10.html)
 [Quiz](quiz_seance_10.html)
 [Exercices](exercices_seance_10.html)
 

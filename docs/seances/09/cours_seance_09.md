@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 PyCharm, NumPy
 
+[Syllabus](syllabus_seance_09.html)
 [Quiz](quiz_seance_09.html)
 [Exercices](exercices_seance_09.html)
 

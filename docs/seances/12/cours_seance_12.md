@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 POO : classes et objets
 
+[Syllabus](syllabus_seance_12.html)
 [Quiz](quiz_seance_12.html)
 [Exercices](exercices_seance_12.html)
 
