@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Boucles, séquences et la parenthèse (`list`, `tuple`, `range`)
 
+[Syllabus](syllabus_seance_03.html)
 [Quiz](quiz_seance_03.html)
 [Exercices](exercices_seance_03.html)
 

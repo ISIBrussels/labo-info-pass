@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Python, Thonny, types, opérateurs, `str`
 
+[Syllabus](syllabus_seance_01.html)
 [Quiz](quiz_seance_01.html)
 [Exercices](exercices_seance_01.html)
 

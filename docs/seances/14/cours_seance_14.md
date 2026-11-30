@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 POO : héritage
 
+[Syllabus](syllabus_seance_14.html)
 [Quiz](quiz_seance_14.html)
 [Exercices](exercices_seance_14.html)
 

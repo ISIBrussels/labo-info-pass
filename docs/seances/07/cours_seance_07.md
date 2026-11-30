@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 Fonction `input()`, manipulation de fichiers (txt, JSON, csv)
 
+[Syllabus](syllabus_seance_07.html)
 [Quiz](quiz_seance_07.html)
 [Exercices](exercices_seance_07.html)
 

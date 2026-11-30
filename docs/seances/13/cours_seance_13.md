@@ -11,6 +11,7 @@ footer: "[Accueil](../../index.html)"
 
 POO : composition
 
+[Syllabus](syllabus_seance_13.html)
 [Quiz](quiz_seance_13.html)
 [Exercices](exercices_seance_13.html)
 
