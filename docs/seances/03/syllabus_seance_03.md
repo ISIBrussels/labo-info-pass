@@ -1,4 +1,4 @@
-# Séance 3 — Types séquentiels : `list`, `tuple` et `range`
+# Séance 3 — Collections ordonnées : `list`, `tuple` et `range`
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

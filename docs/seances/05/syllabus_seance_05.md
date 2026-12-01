@@ -1,4 +1,4 @@
-# Séance 5 — `set` et `dict`
+# Séance 5 — Collections non ordonnées : `set` et `dict`
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

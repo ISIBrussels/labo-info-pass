@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: isib
-title: "Séance 3 — Types séquentiels : `list`, `tuple` et `range`"
+title: "Séance 3 — Collections ordonnées : `list`, `tuple` et `range`"
 paginate: true
 header: "Labo Info Pass — Séance 3 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 3
 
-Types séquentiels : `list`, `tuple` et `range`
+Collections ordonnées : `list`, `tuple` et `range`
 
 [Syllabus](syllabus_seance_03.html)
 [Quiz](quiz_seance_03.html)
