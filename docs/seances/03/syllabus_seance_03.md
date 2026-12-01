@@ -1,4 +1,4 @@
-# Séance 3 — Boucles, séquences et la parenthèse (`list`, `tuple`, `range`)
+# Séance 3 — Types séquentiels : `list`, `tuple` et `range`
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
