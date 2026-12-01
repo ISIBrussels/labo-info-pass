@@ -1,4 +1,4 @@
-# Séance 12 — POO : classes et objets
+# Séance 12 — Programmation Orientée Objet : classes et objets
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

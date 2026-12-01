@@ -119,7 +119,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
 </tr>
 <tr>
 <td align="center">12</td>
-<td>POO : classes et objets</td>
+<td>Programmation Orientée Objet : classes et objets</td>
 <td align="center"><a href="seances/12/cours_seance_12.html">Slides</a></td>
 <td align="center"><a href="seances/12/syllabus_seance_12.html">Syllabus</a></td>
 <td align="center"><a href="seances/12/quiz_seance_12.html">Quiz</a></td>
